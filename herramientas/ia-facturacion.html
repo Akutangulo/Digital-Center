@@ -1,24 +1,22 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-      <link
-        rel="icon"
-        type="image/svg+xml"
-        href="../assets/images/logo-akutangulo-web-design-seo-chatbot-ia.svg"
-      />
+    <link rel="icon" type="image/svg+xml" href="../assets/images/logo-akutangulo-web-design-seo-chatbot-ia.svg" />
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI & API Dashboard - ChatsBotsES</title>
-<link href="../assets/herramientas.css" rel="stylesheet" type="text/css">
+    <link href="../assets/herramientas.css" rel="stylesheet" type="text/css">
 </head>
+
 <body>
 
     <header>
         <h1>ChatsBotsES AI Hub</h1>
         <p class="subtitle">Panel de Control de APIs y Modelos LLM</p>
     </header>
-        <nav class="nav-pills">
+    <nav class="nav-pills">
         <a href="../index.html">Inicio</a>
         <a href="./seo-google.html">SEO</a>
         <a href="#" class="active">Facturación APIs</a>
@@ -32,10 +30,10 @@
     </div>
 
     <div class="grid" id="toolsGrid">
-        </div>
+    </div>
 
     <footer>
-        © 2026 Digital Command Center | Desarrollado para <a href="https://akutangulo.com">Akutangulo.com</a> 
+        © 2026 Digital Command Center | Desarrollado para <a href="https://akutangulo.com">Akutangulo.com</a>
     </footer>
 
     <script>
@@ -65,7 +63,8 @@
             { name: "Claude AI", desc: "Consulta el uso y facturación de tu API de Claude.", url: "https://platform.claude.com/settings/billing", color: "anthropic" },
             { name: "WeatherAPI", desc: "Claves y uso para la API de datos meteorológicos de WeatherAPI.", url: "https://www.weatherapi.com/my/analytics.aspx", color: "blue" },
             { name: "OpenWeatherMap", desc: "Claves y uso para la API de datos meteorológicos históricos y actuales.", url: "https://home.openweathermap.org/api_keys", color: "blue" },
-            { name: "Daytona", desc: "Monitorea los límites de uso y cuotas de tus sandboxes de desarrollo de Daytona.", url: "https://app.daytona.io/dashboard/limits", color: "purple" }
+            { name: "Daytona", desc: "Monitorea los límites de uso y cuotas de tus sandboxes de desarrollo de Daytona.", url: "https://app.daytona.io/dashboard/limits", color: "purple" },
+            { name: "Kilo Code", desc: "Consulta tu perfil, saldo y consumo de créditos en Kilo Code.", url: "https://app.kilo.ai/profile", color: "purple" }
         ];
 
         function displayTools(items) {
@@ -83,8 +82,8 @@
 
         function filterCards() {
             const query = document.getElementById('searchInput').value.toLowerCase();
-            const filtered = tools.filter(t => 
-                t.name.toLowerCase().includes(query) || 
+            const filtered = tools.filter(t =>
+                t.name.toLowerCase().includes(query) ||
                 t.desc.toLowerCase().includes(query)
             );
             displayTools(filtered);
@@ -94,4 +93,5 @@
         displayTools(tools);
     </script>
 </body>
+
 </html>
